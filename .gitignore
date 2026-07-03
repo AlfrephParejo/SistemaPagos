@@ -1,0 +1,31 @@
+# Archivos compilados
+bin/
+obj/
+
+# Configuración de Visual Studio
+.vs/
+
+# Configuración de usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de caché
+*.cache
+
+# Archivos de logs
+*.log
+
+# Configuración de Rider
+.idea/
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Paquetes de NuGet
+packages/
